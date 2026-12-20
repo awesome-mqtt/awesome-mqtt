@@ -72,6 +72,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Emitter](https://github.com/emitter-io/emitter) - A distributed, scalable and fault-tolerant publish-subscribe messaging platform based on MQTT protocol and featuring message storage.
 - [EMQ X](https://github.com/emqx/emqx) - Scalable and Reliable Real-time MQTT Messaging Engine for IoT in 5G Era.
 - [esp_uMQTT_broker](https://github.com/martin-ger/esp_mqtt) - A basic MQTT Broker on the ESP8266.
+- [FlashMQ](https://github.com/halfgaar/FlashMQ) - High-performance, multi-threaded MQTT broker written in C++, supporting MQTT 3.1, 3.1.1 and 5.
 <!--lint disable double-link-->
 - [hbmqtt Broker](https://github.com/beerfactory/hbmqtt) - Python MQTT broker using asyncio.
 <!--lint enable double-link-->
