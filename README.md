@@ -81,6 +81,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [IndiMQ](https://github.com/kovaiedge/indiMQ) - MQTT 3.1.1 and 5 broker in Rust with clustering, persistence, a SQL rule engine, Sparkplug B, MQTT-SN, QUIC and a web dashboard.
 - [Keel MQTT Gateway](https://github.com/keel-iot/keel-mqtt-gateway) - Distributed, cloud-native MQTT broker in Go built on mochi-mqtt, using Raft for strongly-consistent session ownership and ACL, with a gossip-backed routing table (Olric).
 - [KMQTT](https://github.com/davidepianca98/KMQTT) - Kotlin Multiplatform MQTT broker, both embeddable and standalone.
+- [LocalBro](https://github.com/Ksiw/LocalBro) - High-performance open-source MQTT 3.1.1 and 5.0 broker written in Rust, optimized for embedded Linux and single-board computers, with a mouse-enabled TUI for configuration and management, CLI, and daemon mode.
 - [Moquette](https://github.com/moquette-io/moquette) - Java MQTT lightweight broker.
 - [Mosca](https://www.mosca.io/) - Node.js MQTT broker, which can be used Standalone or Embedded in another Node.js application.
 - [Mosquitto](https://mosquitto.org/) - *"*The"** Open Source MQTT Broker.
