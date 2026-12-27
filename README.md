@@ -365,6 +365,8 @@ Here are complete firmwares to turn them into MQTT-controlled smart home nodes:
 
 ### Industry
 
+- [Offline MQTT filter overlap audit](https://github.com/freezweb/maschinenmeldungen-lernen/tree/main/mqtt-filter-audit) - Python tool to find overlapping subscription filters for supplied topic inventories.
+
 - [CODESYS-MQTT](https://github.com/stefandreyer/CODESYS-MQTT) - A MQTT client for CODESYS PLC.
 - [spicierModbus2mqtt](https://github.com/mbs38/spicierModbus2mqtt) - Modbus master which publishes register values via MQTT.
 - [mqtt2opcua](https://github.com/nzfarmer1/mqtt2opcua) - Bi Directional MQTT to OPCUA Bridge.
