@@ -222,7 +222,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ### JavaScript
 
-- [MQTT.js](https://github.com/mqttjs) - MQTT client for Node.js.
+- [MQTT.js](https://github.com/mqttjs/MQTT.js) - MQTT client for Node.js and browsers.
 - [mqtt-elements](https://github.com/mqttjs/mqtt-elements) - Polymer elements for MQTT.
 - [mqtt-wrapper](https://www.webcomponents.org/element/hobbyquaker/mqtt-wrapper/elements/mqtt-wrapper) - Polymer Element that wraps other Elements and links them to MQTT topics.
 <!--lint disable double-link-->
