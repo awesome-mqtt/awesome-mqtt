@@ -366,6 +366,7 @@ Here are complete firmwares to turn them into MQTT-controlled smart home nodes:
 ### Industry
 
 - [CODESYS-MQTT](https://github.com/stefandreyer/CODESYS-MQTT) - A MQTT client for CODESYS PLC.
+- [IoT Conduit](https://github.com/eowencc-ui/iot-conduit) - Industrial IoT gateway with an embedded MQTT broker that stores device telemetry in PostgreSQL or TimescaleDB and forwards it between MQTT and other systems.
 - [spicierModbus2mqtt](https://github.com/mbs38/spicierModbus2mqtt) - Modbus master which publishes register values via MQTT.
 - [mqtt2opcua](https://github.com/nzfarmer1/mqtt2opcua) - Bi Directional MQTT to OPCUA Bridge.
 - [OPC Router](https://www.opc-router.com/4_1-mqtt-client-opc-router-plug-in-en/) - MQTT Gateway (publisher/subscriber) with various plug-ins (OPC UA Bridge, SQL Bridge, REST Bridge, SAP Bridge).
