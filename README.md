@@ -4,6 +4,8 @@
 
 MQTT is a lightweight client-server publish/subscribe messaging protocol, optimized for high-latency or unreliable networks. This protocol is a good choice for Internet of Things applications, Telemetry, Sensor Networks, Smart Metering, Home Automation, Messaging and Notification Services.
 
+To search or filter the GitHub repositories in this list by language and recent activity, use [Browse Awesome](https://browseawesome.com/lists/awesome-mqtt/).
+
 ## Contents
 
 <!--lint disable double-link-->
