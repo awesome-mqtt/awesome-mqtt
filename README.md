@@ -580,6 +580,7 @@ Here are complete firmwares to turn them into MQTT-controlled smart home nodes:
 - [HelloIoT](https://github.com/adrianromero/helloiot) - MQTT client and dashboard application.
 - [HOMR-REACT](https://github.com/klauserber/homr-react) - A configurable MQTT Visualization.
 - [Linear MQTT Dashboard](https://github.com/ravendmaster/linear-mqtt-dashboard) - Easy, customizable control panel - MQTT-client.
+- [LumiLang](https://github.com/lumilang/lumilang-firmware) - Panel firmware for ESP32 touch displays: designs and values arrive over MQTT, touches go back, and a screen changes without rebuilding or flashing the firmware. An AI can write a design. Works with or without Home Assistant. Website: [lumilang.ai](https://lumilang.ai).
 - [MMM-mqtt](https://github.com/javiergayala/MMM-mqtt) - This is an extension for the MagicMirror². It provides the ability to subscribe to MQTT topics and display them.
 - [mqtt-dashboard](https://github.com/jmischler72/mqtt-dashboard) - Self-hostable MQTT dashboard/explorer with drag-and-drop panels like cron, button, log and topic browser to help interact and monitor MQTT topics.
 - [MQTT Dash 2](https://play.google.com/store/apps/details?id=net.routix.mqttdash2) - Android app for building dashboards for MQTT smart home devices and applications. Successor of MQTT Dash, by the same developer.
